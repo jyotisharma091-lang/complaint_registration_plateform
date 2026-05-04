@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View and manage registered complaints">
+  <title>Complaints - Home</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-brand">📋 Complaint Portal</div>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="add.html">New Complaint</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>All Complaints</h1>
+      <p class="subtitle">Showing all registered complaints</p>
+    </div>
+
+    <div id="complaint-list" class="complaint-list">
+      <!-- complaints rendered here by JS -->
+    </div>
+
+    <div id="empty-state" class="empty-state" style="display:none;">
+      <p>No complaints registered yet.</p>
+      <a href="add.html" class="btn">+ Add Complaint</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Complaint Portal. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

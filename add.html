@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Register a new complaint">
+  <title>Complaints - New</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-brand">📋 Complaint Portal</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="add.html" class="active">New Complaint</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>Register a Complaint</h1>
+      <p class="subtitle">Fill in the details below</p>
+    </div>
+
+    <form id="complaint-form" class="form-card">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Your full name" required>
+      </div>
+      <div class="form-group">
+        <label for="city">City</label>
+        <input type="text" id="city" placeholder="Your city" required>
+      </div>
+      <div class="form-group">
+        <label for="mobile">Mobile Number</label>
+        <input type="tel" id="mobile" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+      </div>
+      <div class="form-group">
+        <label for="complaint">Complaint</label>
+        <textarea id="complaint" rows="4" placeholder="Describe your complaint..." required></textarea>
+      </div>
+
+      <div id="ai-section" class="ai-section">
+        <div id="ai-question-container" class="ai-question-container hidden">
+          <div class="ai-prompt">
+            <span class="ai-badge">AI Follow-up</span>
+            <p id="ai-question-text"></p>
+          </div>
+          <div class="form-group">
+            <label for="ai-answer">Your Answer</label>
+            <input type="text" id="ai-answer" placeholder="Type your answer here..." required>
+          </div>
+        </div>
+      </div>
+
+      <button type="button" id="submit-btn" class="btn btn-full">Get Follow-up Question</button>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Complaint Portal. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
